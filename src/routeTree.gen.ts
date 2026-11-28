@@ -10,33 +10,167 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as ApiBiomeRouteImport } from './routes/api/biome'
+import { Route as ApiHealthRouteImport } from './routes/api/health'
+import { Route as ApiSavesRouteImport } from './routes/api/saves'
+import { Route as ApiAuthDevicesRouteImport } from './routes/api/auth/devices'
+import { Route as ApiAuthLoginRouteImport } from './routes/api/auth/login'
+import { Route as ApiAuthLogoutRouteImport } from './routes/api/auth/logout'
+import { Route as ApiAuthLookupRouteImport } from './routes/api/auth/lookup'
+import { Route as ApiAuthMeRouteImport } from './routes/api/auth/me'
+import { Route as ApiAuthPasswordRouteImport } from './routes/api/auth/password'
+import { Route as ApiAuthSignupRouteImport } from './routes/api/auth/signup'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiBiomeRoute = ApiBiomeRouteImport.update({
+  id: '/api/biome',
+  path: '/api/biome',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiHealthRoute = ApiHealthRouteImport.update({
+  id: '/api/health',
+  path: '/api/health',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiSavesRoute = ApiSavesRouteImport.update({
+  id: '/api/saves',
+  path: '/api/saves',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiAuthDevicesRoute = ApiAuthDevicesRouteImport.update({
+  id: '/api/auth/devices',
+  path: '/api/auth/devices',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiAuthLoginRoute = ApiAuthLoginRouteImport.update({
+  id: '/api/auth/login',
+  path: '/api/auth/login',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiAuthLogoutRoute = ApiAuthLogoutRouteImport.update({
+  id: '/api/auth/logout',
+  path: '/api/auth/logout',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiAuthLookupRoute = ApiAuthLookupRouteImport.update({
+  id: '/api/auth/lookup',
+  path: '/api/auth/lookup',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiAuthMeRoute = ApiAuthMeRouteImport.update({
+  id: '/api/auth/me',
+  path: '/api/auth/me',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiAuthPasswordRoute = ApiAuthPasswordRouteImport.update({
+  id: '/api/auth/password',
+  path: '/api/auth/password',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiAuthSignupRoute = ApiAuthSignupRouteImport.update({
+  id: '/api/auth/signup',
+  path: '/api/auth/signup',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/api/biome': typeof ApiBiomeRoute
+  '/api/health': typeof ApiHealthRoute
+  '/api/saves': typeof ApiSavesRoute
+  '/api/auth/devices': typeof ApiAuthDevicesRoute
+  '/api/auth/login': typeof ApiAuthLoginRoute
+  '/api/auth/logout': typeof ApiAuthLogoutRoute
+  '/api/auth/lookup': typeof ApiAuthLookupRoute
+  '/api/auth/me': typeof ApiAuthMeRoute
+  '/api/auth/password': typeof ApiAuthPasswordRoute
+  '/api/auth/signup': typeof ApiAuthSignupRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/api/biome': typeof ApiBiomeRoute
+  '/api/health': typeof ApiHealthRoute
+  '/api/saves': typeof ApiSavesRoute
+  '/api/auth/devices': typeof ApiAuthDevicesRoute
+  '/api/auth/login': typeof ApiAuthLoginRoute
+  '/api/auth/logout': typeof ApiAuthLogoutRoute
+  '/api/auth/lookup': typeof ApiAuthLookupRoute
+  '/api/auth/me': typeof ApiAuthMeRoute
+  '/api/auth/password': typeof ApiAuthPasswordRoute
+  '/api/auth/signup': typeof ApiAuthSignupRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/api/biome': typeof ApiBiomeRoute
+  '/api/health': typeof ApiHealthRoute
+  '/api/saves': typeof ApiSavesRoute
+  '/api/auth/devices': typeof ApiAuthDevicesRoute
+  '/api/auth/login': typeof ApiAuthLoginRoute
+  '/api/auth/logout': typeof ApiAuthLogoutRoute
+  '/api/auth/lookup': typeof ApiAuthLookupRoute
+  '/api/auth/me': typeof ApiAuthMeRoute
+  '/api/auth/password': typeof ApiAuthPasswordRoute
+  '/api/auth/signup': typeof ApiAuthSignupRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/api/biome'
+    | '/api/health'
+    | '/api/saves'
+    | '/api/auth/devices'
+    | '/api/auth/login'
+    | '/api/auth/logout'
+    | '/api/auth/lookup'
+    | '/api/auth/me'
+    | '/api/auth/password'
+    | '/api/auth/signup'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/api/biome'
+    | '/api/health'
+    | '/api/saves'
+    | '/api/auth/devices'
+    | '/api/auth/login'
+    | '/api/auth/logout'
+    | '/api/auth/lookup'
+    | '/api/auth/me'
+    | '/api/auth/password'
+    | '/api/auth/signup'
+  id:
+    | '__root__'
+    | '/'
+    | '/api/biome'
+    | '/api/health'
+    | '/api/saves'
+    | '/api/auth/devices'
+    | '/api/auth/login'
+    | '/api/auth/logout'
+    | '/api/auth/lookup'
+    | '/api/auth/me'
+    | '/api/auth/password'
+    | '/api/auth/signup'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  ApiBiomeRoute: typeof ApiBiomeRoute
+  ApiHealthRoute: typeof ApiHealthRoute
+  ApiSavesRoute: typeof ApiSavesRoute
+  ApiAuthDevicesRoute: typeof ApiAuthDevicesRoute
+  ApiAuthLoginRoute: typeof ApiAuthLoginRoute
+  ApiAuthLogoutRoute: typeof ApiAuthLogoutRoute
+  ApiAuthLookupRoute: typeof ApiAuthLookupRoute
+  ApiAuthMeRoute: typeof ApiAuthMeRoute
+  ApiAuthPasswordRoute: typeof ApiAuthPasswordRoute
+  ApiAuthSignupRoute: typeof ApiAuthSignupRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +182,91 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/biome': {
+      id: '/api/biome'
+      path: '/api/biome'
+      fullPath: '/api/biome'
+      preLoaderRoute: typeof ApiBiomeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/health': {
+      id: '/api/health'
+      path: '/api/health'
+      fullPath: '/api/health'
+      preLoaderRoute: typeof ApiHealthRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/saves': {
+      id: '/api/saves'
+      path: '/api/saves'
+      fullPath: '/api/saves'
+      preLoaderRoute: typeof ApiSavesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/auth/devices': {
+      id: '/api/auth/devices'
+      path: '/api/auth/devices'
+      fullPath: '/api/auth/devices'
+      preLoaderRoute: typeof ApiAuthDevicesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/auth/login': {
+      id: '/api/auth/login'
+      path: '/api/auth/login'
+      fullPath: '/api/auth/login'
+      preLoaderRoute: typeof ApiAuthLoginRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/auth/logout': {
+      id: '/api/auth/logout'
+      path: '/api/auth/logout'
+      fullPath: '/api/auth/logout'
+      preLoaderRoute: typeof ApiAuthLogoutRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/auth/lookup': {
+      id: '/api/auth/lookup'
+      path: '/api/auth/lookup'
+      fullPath: '/api/auth/lookup'
+      preLoaderRoute: typeof ApiAuthLookupRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/auth/me': {
+      id: '/api/auth/me'
+      path: '/api/auth/me'
+      fullPath: '/api/auth/me'
+      preLoaderRoute: typeof ApiAuthMeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/auth/password': {
+      id: '/api/auth/password'
+      path: '/api/auth/password'
+      fullPath: '/api/auth/password'
+      preLoaderRoute: typeof ApiAuthPasswordRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/auth/signup': {
+      id: '/api/auth/signup'
+      path: '/api/auth/signup'
+      fullPath: '/api/auth/signup'
+      preLoaderRoute: typeof ApiAuthSignupRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  ApiBiomeRoute: ApiBiomeRoute,
+  ApiHealthRoute: ApiHealthRoute,
+  ApiSavesRoute: ApiSavesRoute,
+  ApiAuthDevicesRoute: ApiAuthDevicesRoute,
+  ApiAuthLoginRoute: ApiAuthLoginRoute,
+  ApiAuthLogoutRoute: ApiAuthLogoutRoute,
+  ApiAuthLookupRoute: ApiAuthLookupRoute,
+  ApiAuthMeRoute: ApiAuthMeRoute,
+  ApiAuthPasswordRoute: ApiAuthPasswordRoute,
+  ApiAuthSignupRoute: ApiAuthSignupRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

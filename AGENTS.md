@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## One in a Zillion (ported game)
+- `src/arcade/` is the original game copied unchanged; do not refactor it. It is excluded from tsconfig (JS + loose TS); entry types live in `src/types/arcade.d.ts`.
+- Accounts are the game's own username+password (no email) with sessions in the `zillion_session` httpOnly cookie, implemented in `src/lib/arcade-auth.server.ts` on Cloud tables via the service-role client. Why: preserves the original sign-in exactly; Cloud Auth would require email.
+- Game tables have RLS on with no policies: only server routes under `src/routes/api/` touch them.
+- The `/api/*` paths match the original Next.js API so the unchanged client code works.

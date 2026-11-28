@@ -1,0 +1,8 @@
+[
+ {"capability":"game code & styles","source":"src/arcade","outcome":"copied unchanged","status":"verified","next_action":null},
+ {"capability":"schema","source":"drizzle schema","outcome":"migrate to Lovable Cloud tables","status":"verified","next_action":null},
+ {"capability":"records","source":"Postgres","outcome":"no export supplied","status":"pending","next_action":"user may supply CSV exports of players/game_saves/leaderboard_keys"},
+ {"capability":"auth","source":"custom username+password sessions","outcome":"kept as-is (no email in game) on Cloud tables","status":"verified","next_action":null},
+ {"capability":"API endpoints","source":"/api/*","outcome":"same paths as TanStack server routes","status":"verified","next_action":null},
+ {"capability":"global leaderboard","source":"Nostr public relays","outcome":"preserved, client-side","status":"implemented","next_action":null}
+]
